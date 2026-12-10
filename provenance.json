@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_repository": "TheLocusApp/Horus",
+  "source_repository": "AG-Intelligence/Horus",
   "source_path": "horus/src/data/tool-cameras.json",
   "source_revision": "authority-assets candidate; see source_sha256 and release PR",
   "reviewed_date": "2026-12-10",

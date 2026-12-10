@@ -1,4 +1,5 @@
 """Validate the public data shape without network or dependencies."""
+import hashlib
 import json
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -18,4 +19,8 @@ def validate(data):
 
 
 if __name__ == '__main__':
+    folder = Path(__file__).parent
+    receipt = json.loads((folder/'provenance.json').read_text(encoding='utf-8'))
+    actual = hashlib.sha256((folder/'cameras.json').read_bytes().replace(b'\r\n',b'\n')).hexdigest()
+    assert actual == receipt['source_sha256'], 'Canonical camera data hash mismatch'
     print('PASS:', validate(json.loads(Path(__file__).with_name('cameras.json').read_text(encoding='utf-8'))), 'documented profiles')

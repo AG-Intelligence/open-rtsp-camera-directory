@@ -30,3 +30,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Provide a primary manufacturer source, e
 The structured database and original notes are MIT licensed. Linked manufacturer manuals and trademarks retain their owners' rights. No manufacturer article, logo or model weights are redistributed.
 
 Maintained by the [Horus AI](https://horusapp.io/) team at AG Intelligence Ltd.
+
+The source SHA-256 in `provenance.json` normalises CRLF to LF before hashing UTF-8 bytes, so Windows and Linux agree. `python validate.py` checks this receipt as well as the data shape.

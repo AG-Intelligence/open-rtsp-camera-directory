@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "source_repository": "TheLocusApp/Horus",
+  "source_path": "horus/src/data/tool-cameras.json",
+  "source_revision": "authority-assets candidate; see source_sha256 and release PR",
+  "reviewed_date": "2026-12-10",
+  "sync_direction": "Horus canonical JSON -> this distributable; community PRs require primary evidence and upstream review",
+  "documented_brands": 25,
+  "scope": "Manufacturer-documented families and discovery guidance; not a camera compatibility certification",
+  "source_sha256": "c93430fbbe8354a55cf7f88f28d111748e0a947eab9ae82aa080c78473dbf77c"
+}
